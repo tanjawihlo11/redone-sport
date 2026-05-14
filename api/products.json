@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "name": "REDONE X1 PRO",
+    "category": "Running",
+    "price": 189.99,
+    "originalPrice": 229.99,
+    "badge": "BESTSELLER",
+    "description": "Carbon-plate racing shoe engineered for elite performance.",
+    "colors": ["#ff0000", "#ffffff", "#1a1a1a"],
+    "rating": 4.9,
+    "reviews": 312,
+    "image": "shoe1"
+  },
+  {
+    "id": 2,
+    "name": "REDONE APEX TRAINER",
+    "category": "Training",
+    "price": 149.99,
+    "originalPrice": 179.99,
+    "badge": "NEW",
+    "description": "All-day comfort meets explosive training power.",
+    "colors": ["#000000", "#e63946", "#888888"],
+    "rating": 4.8,
+    "reviews": 198,
+    "image": "shoe2"
+  },
+  {
+    "id": 3,
+    "name": "REDONE STEALTH COURT",
+    "category": "Basketball",
+    "price": 219.99,
+    "originalPrice": 259.99,
+    "badge": "HOT",
+    "description": "Dominate the court with unparalleled ankle support.",
+    "colors": ["#0d0d0d", "#ffffff", "#c9b037"],
+    "rating": 4.7,
+    "reviews": 445,
+    "image": "shoe3"
+  },
+  {
+    "id": 4,
+    "name": "REDONE ULTRA BOOST",
+    "category": "Running",
+    "price": 169.99,
+    "originalPrice": 199.99,
+    "badge": "LIMITED",
+    "description": "Maximum energy return. Minimum weight.",
+    "colors": ["#1a1a2e", "#e63946", "#ffffff"],
+    "rating": 4.9,
+    "reviews": 567,
+    "image": "shoe4"
+  },
+  {
+    "id": 5,
+    "name": "REDONE POWER SLIDE",
+    "category": "Soccer",
+    "price": 134.99,
+    "originalPrice": 159.99,
+    "badge": null,
+    "description": "Precision engineered for the beautiful game.",
+    "colors": ["#000000", "#00ff88", "#ffffff"],
+    "rating": 4.6,
+    "reviews": 233,
+    "image": "shoe5"
+  },
+  {
+    "id": 6,
+    "name": "REDONE SHADOW GTX",
+    "category": "Trail",
+    "price": 199.99,
+    "originalPrice": 239.99,
+    "badge": "ECO",
+    "description": "Waterproof trail runner built for any terrain.",
+    "colors": ["#2d2d2d", "#4a7c59", "#c9b037"],
+    "rating": 4.8,
+    "reviews": 189,
+    "image": "shoe6"
+  }
+]
